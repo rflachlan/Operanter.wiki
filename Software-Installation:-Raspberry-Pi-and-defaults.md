@@ -44,18 +44,18 @@ This will allow the Raspberry Pi to boot directly into the GUI without a passwor
 
 1. Change boot defaults by following the instructions here (summarised below): [http://raspberrypi.stackexchange.com/questions/12538/boot-into-the-gui-after-changing-default-user](http://raspberrypi.stackexchange.com/questions/12538/boot-into-the-gui-after-changing-default-user)
 
-```sudo nano /usr/bin/raspiconfig```
+  ```sudo nano /usr/bin/raspiconfig```
   * Search for `pi` and replace with `newuser`.
 
-```sudo nano /etc/lightdm/lightdm.conf```
+  ```sudo nano /etc/lightdm/lightdm.conf```
   * Search for `pi` and replace with `newuser`.
 
-```sudo raspi-config```
+  ```sudo raspi-config```
   * Select `Boot from Desktop GUI, automatically logged in as 'pi' user"`. NB: This will actually boot to newuser, not pi.
 
 ## Allow newuser to sudo commands without password
 
 This is also not necessary, but will allow you to execute the scripts (below) that open your webcam video and the Operanter software without a keyboard. This will also restore the ability to shutdown properly through the GUI.
 
-```sudo visudo```
+  ```sudo visudo```
   * At bottom, change `pi ALL=` to `newuser ALL=`.
