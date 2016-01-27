@@ -2,7 +2,7 @@ We suggest you carry out the steps below on a Raspberry Pi with a keyboard, mous
 
 ## Install Raspbian Jessie
 
-1. Download Jessie from here: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/)
+1. On a separate computer, download Jessie from here: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/)
 
 2. Unzip the downloaded file.
 
