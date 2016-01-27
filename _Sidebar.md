@@ -1,9 +1,9 @@
-1. Introduction
+1. [Introduction](https://github.com/rflachlan/Operanter/wiki)
 
 2. Software Installation
-  * Raspberry Pi OS and defaults
-  * Webcam Setup
-  * Audio Setup
-  * Operanter
+  * [Raspberry Pi OS and defaults](https://github.com/rflachlan/Operanter/wiki/Software-Installation:-Raspberry-Pi-and-defaults)
+  * [Webcam](https://github.com/rflachlan/Operanter/wiki/Webcam-setup)
+  * [Audio](https://github.com/rflachlan/Operanter/wiki/Audio-setup)
+  * [Operanter](https://github.com/rflachlan/Operanter/wiki/Install-Operanter)
 
 3. Hardware Installation
