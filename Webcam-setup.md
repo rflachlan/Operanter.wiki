@@ -9,14 +9,20 @@ Our sound attenuation chambers have no viewing windows, so we use a Genius Wide 
   * Find the name of your webcam device. `ls /dev/video*`
 
   * Make a bash script on the Desktop.
-    ```cd Desktop
-    sudo nano run_vlc.sh```
+    ```
+    cd Desktop
+    sudo nano run_vlc.sh
+    ```
 
   * Fill the script with this text (where `/dev/video0` directs to the name of your device):
-    ```#!/bin/bash
-    vlc v4l2:///dev/video0```
+    ```
+    #!/bin/bash
+    vlc v4l2:///dev/video0
+    ```
 
   * Save.
 
   * Make the script executable.
-    ```sudo chmod 755 run_vlc.sh```
+    ```
+    sudo chmod 755 run_vlc.sh
+    ```
