@@ -29,7 +29,7 @@ This will protect any personal data, especially if you plan to connect to a netw
 
 1. Create a new user with sudo powers. `sudo useradd -m newuser -G sudo`
 
-2. Change the password of your new user. Follow the instructions after running this code: `sudo passwd newuser`
+2. Change the password of your new user. Follow the instructions after running `sudo passwd newuser`
 
 3. Log out and in again as newuser.
 
