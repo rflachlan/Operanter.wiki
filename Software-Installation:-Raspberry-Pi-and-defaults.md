@@ -14,28 +14,32 @@ We suggest you carry out the steps below on a Raspberry Pi with a keyboard, mous
 
 5. The following steps should be taken if you intend to clone from this SD card. These steps partition the SD card so that your installation is smaller than the full size of the SD card. Not all SD cards are the same, and the actual size of an SD card can be as much as 4GB smaller than its nominal size. These instructions will make it simpler to clone to another SD card that is nominally, but not exactly the same size.
   * Install gparted.
-    `sudo apt-get install gparted`
+    ```sudo apt-get install gparted```
   * Run gparted.
-    `sudo gparted`
+    ```sudo gparted```
   * Delete the ext4 partition using the GUI.
   * Create a new partition the size you want using the GUI. I created one that was only 25600 MB (25GB) so that it would fit onto any future 32GB SD card.
   * Close gparted.
-  * Grow the file system to fill the partition. If mmcblk0p2 is not the name of your new partition, replace it in the code with the name.
-  `sudo resize2fs /dev/mmcblk0p2`
+  * Grow the file system to fill the partition. If `mmcblk0p2` is not the name of your new partition, replace it in the code with the name.
+    ```sudo resize2fs /dev/mmcblk0p2```
 
 ## Change the username and password
 
 This will protect any personal data, especially if you plan to connect to a network and want to make your computer more difficult to discover. "newuser" is your new username.
 
-1. Create a new user with sudo powers. `sudo useradd -m newuser -G sudo`
+1. Create a new user with sudo powers. 
+    ```sudo useradd -m newuser -G sudo```
 
-2. Change the password of your new user. Follow the instructions after running `sudo passwd newuser`
+2. Change the password of your new user. Follow the instructions after running 
+    ```sudo passwd newuser```
 
 3. Log out and in again as newuser.
 
-4. Check whether newuser has sudo powers by testing with visudo. `sudo visudo`
+4. Check whether newuser has sudo powers by testing with visudo. 
+    ```sudo visudo```
 
-5. Delete your default user. `sudo deluser -remove-home pi`
+5. Delete your default user. 
+    ```sudo deluser -remove-home pi```
 
 
 ## Change the boot defaults
