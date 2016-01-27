@@ -61,3 +61,21 @@ This is also not necessary, but will allow you to execute the scripts (below) th
 
   ```sudo visudo```
   * At bottom, change `pi ALL=` to `newuser ALL=`.
+
+## Change some touchscreen defaults
+
+1. Change the double clicking rate for the touchscreen. The default settings for the Raspberry Pi make it difficult to open executable bash scripts on the Desktop when using the touchscreen.
+
+  * Open or create the touchscreen default file.
+    ```sudo nano ~/gtkrc-2.0```
+
+  * Add this text to the file: ```gtk-double-click-time=1000```
+
+  * Save.
+
+2. If your touchscreen display is upside down, invert it.
+
+  * Open the config file.
+    ```sudo nano /boot/config.txt```
+
+  * Add or change this line: ```lcd_rotate=2```
