@@ -1,5 +1,3 @@
-# Software Installation: Raspberry Pi and defaults
-
 We suggest you carry out the steps below on a Raspberry Pi with a keyboard, mouse, and monitor. After these steps are complete, your Raspberry Pi will be set up to run with the Raspberry Pi touchscreen only. You will need an SD card (we use a large 32GB card, but a much smaller one will do.)
 
 ## Install Raspbian Jessie
