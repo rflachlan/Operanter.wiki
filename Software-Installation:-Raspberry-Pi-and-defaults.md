@@ -44,7 +44,7 @@ This will protect any personal data, especially if you plan to connect to a netw
 
 This will allow the Raspberry Pi to boot directly into the GUI without a password. You can skip this step, but will need a physical keyboard every time you restart the Raspberry Pi.
 
-1. Change boot defaults by following the instructions here (summarised below): [http://raspberrypi.stackexchange.com/questions/12538/boot-into-the-gui-after-changing-default-user](http://raspberrypi.stackexchange.com/questions/12538/boot-into-the-gui-after-changing-default-user)
+* Change boot defaults by following the instructions here (summarised below): [http://raspberrypi.stackexchange.com/questions/12538/boot-into-the-gui-after-changing-default-user](http://raspberrypi.stackexchange.com/questions/12538/boot-into-the-gui-after-changing-default-user)
 
   ```sudo nano /usr/bin/raspiconfig```
   * Search for `pi` and replace with `newuser`.
