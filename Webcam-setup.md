@@ -1,6 +1,6 @@
 Our sound attenuation chambers have no viewing windows, so we use a Genius Wide Angle webcam, along with VLC media player and MJPG-Streamer.
 
-## For monitoring purposes
+## VLC for monitoring
 
 1. Install VLC media player. `sudo apt-get install vlc`
 
@@ -26,3 +26,32 @@ Our sound attenuation chambers have no viewing windows, so we use a Genius Wide 
     ```
     sudo chmod 755 run_vlc.sh
     ```
+
+3. To run this script, double click on run_vlc.sh on the Desktop and select "Execute in Terminal".
+
+## MJPG-Streamer for streaming
+
+We stream video via the local network so the birds can be monitored on other computers on the local network.
+
+1. Install MJPG-Streamer using these instructions (through the "Export Paths" step). [http://jacobsalmela.com/raspberry-pi-webcam-using-mjpg-streamer-over-internet/](http://jacobsalmela.com/raspberry-pi-webcam-using-mjpg-streamer-over-internet/)
+
+2. Make MJPG-Streamer run in the background.
+
+  * Make a bash script on the Desktop.
+    ```
+    sudo nano /etc/init.d/livestream.sh
+    ```
+
+  * Fill the script with this text, where <username> and <password> are the username and password you want to protect the website with:
+    ```
+    #!/bin/bash
+    /usr/local/bin/mjpg_streamer -l "/usr/local/lib/input_uc.so -y" -o "/usr/local/lib/output_http.so -w /usr/local/www -c <username>:<password>" -b
+    ```
+
+  * Make the script executable.
+    ```
+    sudo chmod 755 /etc/init.d/livestream.sh
+    sudo update-rc.d livestream.sh defaults
+    ```
+
+  * Reboot.
