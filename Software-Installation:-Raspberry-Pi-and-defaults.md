@@ -59,8 +59,9 @@ This will allow the Raspberry Pi to boot directly into the GUI without a passwor
 
 This is also not necessary, but will allow you to execute the scripts (below) that open your webcam video and the Operanter software without a keyboard. This will also restore the ability to shutdown properly through the GUI.
 
-  ```sudo visudo```
-  * At bottom, change `pi ALL=` to `newuser ALL=`.
+  * Run the sudo editor. ```sudo visudo```
+
+    * At bottom, change `pi ALL=` to `newuser ALL=`.
 
 ## Change some touchscreen defaults
 
