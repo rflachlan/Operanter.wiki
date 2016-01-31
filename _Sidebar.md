@@ -6,4 +6,4 @@
   * [Audio](https://github.com/rflachlan/Operanter/wiki/Audio-setup)
   * [Operanter](https://github.com/rflachlan/Operanter/wiki/Install-Operanter)
 
-3. Hardware Installation
+3. [Hardware Installation](https://github.com/rflachlan/Operanter/wiki/Hardware-(to-be-updated))
