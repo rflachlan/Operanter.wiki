@@ -1,0 +1,37 @@
+## LED/switches
+
+<img src="https://lh3.googleusercontent.com/QL3Y2LFoOPpErjDwje8kHdio23YclDCcOWCm9s5PDTfivSXNLde1rCWNt3lP0UbKVyKjrZNmp7_5H8IyFo7hVFG8HWNxBY4u-WbrfcOFUzLPudXoj-FcCGxtehLq_1LSQKjgi9HD_Xa84IDswfL484Udpsx0vqKquEHZdEmK0o0_TF93fen61wbTVIu8m9h6ZyFXSiNJAQupBQcGk-LVrPEbPzCSJnA6DrHtoCyKSQZrpnX-joCu2wyBvUFxgZsw92xOe2ywEVPHCNdXgvzhabSMXfEH1OCqXCBpmMxvVR2xB_7LxHhqmoDi7pbi749swIY2fgFryzn5Z19yGn2k7sVC7vLwj476FjCAHJ5nO1WbpfcAmet9QdVBSgZRPpeKRIdOdqt09trc3hNg1kHHIqsKw2J4jpz3HRXJZnlvR9mztf9uEZAlMLO3-L0br1mMPoJShyYtewy1p6vXw6gAAbFzuWVajyodpLlHE1Z4yAGfUlKy79ZWAIoyqmcXT8QFz8YPHkUnybbzgOcvOUuTWZB7N5J4upqrHNkWTXmx_6e8vURVU1Fg-nLiW3H8h750foHR=w2863-h1908-no" width="400">
+
+* Flat-headed LED that is clear when off and red when on.
+
+* Highly sensitive vibration sensor mounted to LED that requires ~1g of force to trigger.
+
+* Contained in a white plastic case with Ethernet jack.
+
+## Food hatch mechanism
+
+<img src="https://lh3.googleusercontent.com/KCDrRA8mYfd677jakQ6N0c6xQSSwmhIFz236xSNlHwk0nrfTw0lfpS7Y9nycIkL1aRsVu-xNFzXyx4BRsrOYeeYaI4kuWroW9EvaIG6BBakU0AfdSjvoh4h9lOESTn2tlaKAUAyKOnftjh_opYNMtINifCY8VXzUUY25aeZykrI8j36v9PtumEx2RK8Mnm6GdSToHeDw5GF9QABUbJFd8gwNV6E-M3y6ejIWJoAQnf70lQvjgAw43CpuG-WSlTSYHfHOYcwUJlpSECWVFCs-36BjzWGVkbGfIzhxdhgqCJkkQ30Qes11t8BPJnfjyZNYw9CjQUZomYes-sH73N2LTZbHRXGGOQKgtR4fGvC5KriJW9HwaLx5rZxHEmrN3Njey1H4_C9_tfZXGlp9TlRzw6ZI6PPNzLrKpMoW_VkEMGTb8D9SNIeal1kUSpipGxOicn3eOzSaOsYdCMzJQcXOSkl_g74lCoXPZ5d9P97oMKXrCE2wzDxAe2rGNO0ypTDrWdWD3QO9ycCH__RY96CPpkM7xUhG3113nqlcu6E9em6R1uGzcJryL4WWHT1eIGjAb70w=w1910-h1275-no" width="400">
+
+* Linear actuator controls a sliding plastic panel that runs on rails.
+
+* Covers and opens a food hatch.
+
+* Large food hopper reduces likelihood of food getting stuck.
+
+* Powered by a 2.5A power cable.
+
+## Raspberry Pi
+
+<img src="https://lh3.googleusercontent.com/1_Z4oZodq97DQcBeOzVLf0Gq44gLp65QTGVLff4rRNwC-i1hKZeRsw4R7w4z0uufyFceqQyH5K0OF307YZSzHmJ01o2jy_E8vnikPxLkaMORyJtudqo4WjD5fwKEvnLbCKzrS4XZhGM7Nfl9bUruBHk2J00JDTxOLhsYOZjPUy9svxyvYgpC25yY3fzB9mlCWGgUiyUXtA9hzFE6L7AtHL5HPPX3WphIM7Li5p8RuO-V_Jrb-3CIXUTD0iCjivCnJF1nlyx7jh4Ez6xZi7cMkSW_kEu-cHedNbDMcxPuwLbU7_3cDJtqjtptlznsB5L3VhtFgRkt7CFHiGLzSxXV3IUL3Hqoj9qXGF9HLqKKmb_luRnIrIkwRiRcA791em_5CNykJwc2VXxezRqCCygyEqmH0wDjQLDFJr8qd6qto5b9ohxT2fZXmlq3MMi_dlMIIESaMeJ7Z9lLps40GQCw9xkLcBqwLMWd-xOuZhEhOw3siGQlA7jz1HDt4EIkc2gklR8ZDdlKgWmWu5tjhaH_ihK-J9Q99rGAXdCqFI8v9XNjiRAPLKsDEZsSUajZvH6ELzEh=w1910-h1275-no" width="400">
+
+* 32GB SD card runs the OS
+
+* GPIO pins connect the RPi to:
+  
+  * 2 LED/switch Ethernet jacks
+  
+  * 1 food mechanism Ethernet jack
+
+  * Energenie radio board
+
+  * Touchscreen
