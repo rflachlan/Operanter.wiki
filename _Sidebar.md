@@ -8,7 +8,7 @@
 
 3. [Hardware Installation](https://github.com/rflachlan/Operanter/wiki/Hardware-(to-be-updated))
 
-4. Using Operanter
+4. [Using Operanter](https://github.com/rflachlan/Operanter/wiki/Using-Operanter)
   * [Schedule tab](https://github.com/rflachlan/Operanter/wiki/Schedule)
   * [Scheme tab](https://github.com/rflachlan/Operanter/wiki/Scheme)
   * [Log tab](https://github.com/rflachlan/Operanter/wiki/Log)
